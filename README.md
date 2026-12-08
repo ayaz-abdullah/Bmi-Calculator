@@ -1,4 +1,4 @@
-<img width="1279" height="719" alt="QR-Code-Generator" src="https://github.com/ayaz300/Bmi-Calculator/blob/main/BMI%20Calculator.png" />
+<img width="1279" height="719" alt="QR-Code-Generator" src="https://github.com/ayaz-abdullah/Bmi-Calculator/blob/main/BMI%20Calculator.png" />
 
 # 🏋️‍♂️ BMI Calculator
 
@@ -31,7 +31,7 @@ BMI-Calculator/
 🚀 Getting Started
 
 1. Clone the repository:
-   git clone https://github.com/ayaz300/bmi-calculator.git
+   git clone https://github.com/ayaz-abdullah/bmi-calculator.git
 
 2. Navigate to the project folder:
    cd bmi-calculator
@@ -42,7 +42,7 @@ No additional installation or dependencies are required!
 
 📸 Screenshot
 
-Add your screenshot link here (e.g., https://github.com/ayaz300/bmi-calculator/blob/main/BMI%20Calculator.png)
+Add your screenshot link here (e.g., https://github.com/ayaz-abdullah/bmi-calculator/blob/main/BMI%20Calculator.png)
 
 🎯 Future Improvements
 
@@ -58,4 +58,4 @@ Contributions are welcome! Feel free to fork this repository, make improvements,
 👨‍💻 Author
 
 Your Name
-GitHub: https://github.com/ayaz300
+GitHub: https://github.com/ayaz-abdullah
